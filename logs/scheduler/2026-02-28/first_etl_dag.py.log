@@ -1,0 +1,928 @@
+[2026-02-28T20:59:55.687+0000] {processor.py:161} INFO - Started process (PID=3468) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T20:59:55.692+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T20:59:55.699+0000] {logging_mixin.py:188} INFO - [2026-02-28T20:59:55.698+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T20:59:55.795+0000] {logging_mixin.py:188} INFO - [2026-02-28T20:59:55.779+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/first_etl_dag.py
+Traceback (most recent call last):
+  File "/opt/airflow/dags/first_etl_dag.py", line 19, in <module>
+    from etl_script import extract_data, transform_data, load_data
+ModuleNotFoundError: No module named 'etl_script'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/first_etl_dag.py", line 21, in <module>
+    raise ImportError(f"No se pudo importar etl_script.py. Asegúrate de que '{scripts_dir}' esté en sys.path. Error: {e}")
+ImportError: No se pudo importar etl_script.py. Asegúrate de que '/opt/airflow/dags/../etl' esté en sys.path. Error: No module named 'etl_script'
+[2026-02-28T20:59:55.802+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T20:59:55.868+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.193 seconds
+[2026-02-28T21:00:20.747+0000] {processor.py:161} INFO - Started process (PID=3517) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:00:20.751+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:00:20.757+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:00:20.756+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:00:20.816+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:00:20.804+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/first_etl_dag.py
+Traceback (most recent call last):
+  File "/opt/airflow/dags/first_etl_dag.py", line 19, in <module>
+    from etl_script import extract_data, transform_data, load_data
+ModuleNotFoundError: No module named 'etl_script'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/first_etl_dag.py", line 21, in <module>
+    raise ImportError(f"No se pudo importar etl_script.py. Asegúrate de que '{scripts_dir}' esté en sys.path. Error: {e}")
+ImportError: No se pudo importar etl_script.py. Asegúrate de que '/opt/airflow/dags/../etl' esté en sys.path. Error: No module named 'etl_script'
+[2026-02-28T21:00:20.821+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:00:20.882+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.149 seconds
+[2026-02-28T21:00:50.757+0000] {processor.py:161} INFO - Started process (PID=3577) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:00:50.769+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:00:50.792+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:00:50.790+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:00:50.874+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:00:50.866+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/first_etl_dag.py
+Traceback (most recent call last):
+  File "/opt/airflow/dags/first_etl_dag.py", line 19, in <module>
+    from etl_script import extract_data, transform_data, load_data
+ModuleNotFoundError: No module named 'etl_script'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/first_etl_dag.py", line 21, in <module>
+    raise ImportError(f"No se pudo importar etl_script.py. Asegúrate de que '{scripts_dir}' esté en sys.path. Error: {e}")
+ImportError: No se pudo importar etl_script.py. Asegúrate de que '/opt/airflow/dags/../etl' esté en sys.path. Error: No module named 'etl_script'
+[2026-02-28T21:00:50.878+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:00:50.936+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.197 seconds
+[2026-02-28T21:01:05.695+0000] {processor.py:161} INFO - Started process (PID=3614) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:05.699+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:01:05.705+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:05.704+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:06.020+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:06.355+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:06.354+0000] {override.py:1769} INFO - Created Permission View: can edit on DAG:first_simple_etl_dag
+[2026-02-28T21:01:06.382+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:06.381+0000] {override.py:1769} INFO - Created Permission View: can delete on DAG:first_simple_etl_dag
+[2026-02-28T21:01:06.407+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:06.406+0000] {override.py:1769} INFO - Created Permission View: can read on DAG:first_simple_etl_dag
+[2026-02-28T21:01:06.409+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:06.408+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:01:06.444+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:06.443+0000] {dag.py:3058} INFO - Creating ORM DAG for first_simple_etl_dag
+[2026-02-28T21:01:06.446+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:06.446+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:01:06.513+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.410 seconds
+[2026-02-28T21:01:06.599+0000] {processor.py:161} INFO - Started process (PID=3618) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:06.602+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:01:06.607+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:06.607+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:07.391+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:07.462+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:07.461+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:01:07.543+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:07.542+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:01:07.741+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.156 seconds
+[2026-02-28T21:01:07.832+0000] {processor.py:161} INFO - Started process (PID=3620) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:07.835+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:01:07.842+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:07.841+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:08.618+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:08.683+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:08.682+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:01:08.757+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:08.757+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:01:08.895+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.278 seconds
+[2026-02-28T21:01:09.123+0000] {processor.py:161} INFO - Started process (PID=3622) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:09.126+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:01:09.133+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:09.131+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:10.387+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:10.432+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:10.431+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:01:10.518+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:10.518+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:01:10.608+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.493 seconds
+[2026-02-28T21:01:10.721+0000] {processor.py:161} INFO - Started process (PID=3624) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:10.723+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:01:10.729+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:10.728+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:11.255+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:11.310+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:11.307+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:01:11.374+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:11.369+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:01:11.445+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.038 seconds
+[2026-02-28T21:01:41.622+0000] {processor.py:161} INFO - Started process (PID=3682) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:41.627+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:01:41.633+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:41.632+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:42.495+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:01:42.534+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:42.533+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:01:42.559+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:01:42.559+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:01:42.606+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.996 seconds
+[2026-02-28T21:02:07.302+0000] {processor.py:161} INFO - Started process (PID=3739) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:02:07.305+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:02:07.316+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:02:07.314+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:02:08.017+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:02:08.288+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:02:08.287+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:02:08.357+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:02:08.348+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:02:08.522+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.236 seconds
+[2026-02-28T21:02:39.320+0000] {processor.py:161} INFO - Started process (PID=3796) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:02:39.330+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:02:39.346+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:02:39.343+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:02:40.813+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:02:40.869+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:02:40.868+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:02:40.911+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:02:40.910+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:02:41.027+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.717 seconds
+[2026-02-28T21:03:11.101+0000] {processor.py:161} INFO - Started process (PID=3858) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:03:11.105+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:03:11.111+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:03:11.110+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:03:12.224+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:03:12.277+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:03:12.276+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:03:12.313+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:03:12.313+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:03:12.365+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.277 seconds
+[2026-02-28T21:03:41.128+0000] {processor.py:161} INFO - Started process (PID=3916) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:03:41.132+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:03:41.140+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:03:41.139+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:03:42.294+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:03:42.353+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:03:42.352+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:03:42.387+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:03:42.386+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:03:42.431+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.313 seconds
+[2026-02-28T21:04:11.203+0000] {processor.py:161} INFO - Started process (PID=3973) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:04:11.206+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:04:11.232+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:04:11.228+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:04:12.776+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:04:12.883+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:04:12.882+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:04:13.100+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:04:13.098+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:04:13.243+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 2.052 seconds
+[2026-02-28T21:04:41.235+0000] {processor.py:161} INFO - Started process (PID=4028) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:04:41.238+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:04:41.244+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:04:41.243+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:04:42.784+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:04:42.872+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:04:42.871+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:04:42.919+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:04:42.918+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:04:42.994+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.774 seconds
+[2026-02-28T21:05:11.299+0000] {processor.py:161} INFO - Started process (PID=4084) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:05:11.302+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:05:11.310+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:05:11.309+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:05:12.482+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:05:12.537+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:05:12.536+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:05:12.583+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:05:12.582+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:05:12.653+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.369 seconds
+[2026-02-28T21:05:41.489+0000] {processor.py:161} INFO - Started process (PID=4141) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:05:41.494+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:05:41.499+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:05:41.498+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:05:43.667+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:05:43.749+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:05:43.747+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:05:43.787+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:05:43.787+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:05:43.852+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 2.377 seconds
+[2026-02-28T21:06:17.717+0000] {processor.py:161} INFO - Started process (PID=4198) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:06:17.721+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:06:17.727+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:06:17.726+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:06:12.573+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:06:12.639+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:06:12.638+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:06:12.718+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:06:12.717+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:06:12.806+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.464 seconds
+[2026-02-28T21:06:42.923+0000] {processor.py:161} INFO - Started process (PID=4258) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:06:42.926+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:06:42.931+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:06:42.930+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:06:43.827+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:06:43.920+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:06:43.916+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:06:43.983+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:06:43.983+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:06:44.162+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.245 seconds
+[2026-02-28T21:07:14.552+0000] {processor.py:161} INFO - Started process (PID=4315) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:07:14.563+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:07:14.578+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:07:14.569+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:07:16.198+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:07:16.241+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:07:16.240+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:07:16.279+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:07:16.278+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:07:16.339+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.833 seconds
+[2026-02-28T21:07:52.826+0000] {processor.py:161} INFO - Started process (PID=4381) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:07:52.833+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:07:52.840+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:07:52.839+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:07:47.576+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:07:47.648+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:07:47.647+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:07:47.698+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:07:47.697+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:07:47.870+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.457 seconds
+[2026-02-28T21:08:18.269+0000] {processor.py:161} INFO - Started process (PID=4433) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:08:18.272+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:08:18.283+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:08:18.282+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:08:19.647+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:08:19.735+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:08:19.734+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:08:19.784+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:08:19.784+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:08:19.874+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.623 seconds
+[2026-02-28T21:08:46.701+0000] {processor.py:161} INFO - Started process (PID=4487) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:08:46.704+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:08:46.711+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:08:46.710+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:08:47.809+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:08:47.888+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:08:47.888+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:08:47.944+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:08:47.943+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:08:47.996+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.303 seconds
+[2026-02-28T21:09:16.765+0000] {processor.py:161} INFO - Started process (PID=4542) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:09:16.767+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:09:16.772+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:09:16.771+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:09:17.630+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:09:17.698+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:09:17.696+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:09:17.778+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:09:17.777+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:09:17.839+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.083 seconds
+[2026-02-28T21:09:53.171+0000] {processor.py:161} INFO - Started process (PID=4598) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:09:53.184+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:09:53.197+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:09:53.194+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:09:47.732+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:09:47.782+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:09:47.781+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:09:47.822+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:09:47.822+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:09:47.895+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.089 seconds
+[2026-02-28T21:10:18.183+0000] {processor.py:161} INFO - Started process (PID=4657) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:10:18.186+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:10:18.191+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:10:18.190+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:10:19.167+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:10:19.212+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:10:19.211+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:10:19.261+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:10:19.261+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:10:19.311+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.138 seconds
+[2026-02-28T21:10:53.290+0000] {processor.py:161} INFO - Started process (PID=4714) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:10:53.294+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:10:46.897+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:10:46.895+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:10:47.853+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:10:47.943+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:10:47.942+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:10:47.992+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:10:47.991+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:10:48.060+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.196 seconds
+[2026-02-28T21:11:18.472+0000] {processor.py:161} INFO - Started process (PID=4774) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:11:18.477+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:11:18.485+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:11:18.484+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:11:19.489+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:11:19.539+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:11:19.538+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:11:19.583+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:11:19.581+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:11:19.683+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.224 seconds
+[2026-02-28T21:11:50.208+0000] {processor.py:161} INFO - Started process (PID=4834) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:11:50.211+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:11:50.218+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:11:50.216+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:11:51.454+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:11:51.643+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:11:51.641+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:11:51.727+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:11:51.726+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:11:51.805+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.605 seconds
+[2026-02-28T21:12:21.976+0000] {processor.py:161} INFO - Started process (PID=4900) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:12:21.980+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:12:21.991+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:12:21.990+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:12:22.724+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:12:22.768+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:12:22.767+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:12:22.794+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:12:22.794+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:12:22.839+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.901 seconds
+[2026-02-28T21:12:47.157+0000] {processor.py:161} INFO - Started process (PID=4946) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:12:47.167+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:12:47.177+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:12:47.173+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:12:48.158+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:12:48.243+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:12:48.240+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:12:48.291+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:12:48.291+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:12:48.363+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.227 seconds
+[2026-02-28T21:13:18.574+0000] {processor.py:161} INFO - Started process (PID=5006) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:13:18.577+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:13:18.588+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:13:18.587+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:13:20.042+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:13:20.127+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:13:20.125+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:13:20.210+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:13:20.210+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:13:20.350+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.784 seconds
+[2026-02-28T21:13:53.433+0000] {processor.py:161} INFO - Started process (PID=5062) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:13:53.436+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:13:53.443+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:13:53.442+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:13:47.978+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:13:48.032+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:13:48.031+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:13:48.066+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:13:48.066+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:13:48.128+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.090 seconds
+[2026-02-28T21:14:18.595+0000] {processor.py:161} INFO - Started process (PID=5120) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:14:18.598+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:14:12.230+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:14:12.230+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:14:13.375+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:14:13.422+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:14:13.422+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:14:13.452+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:14:13.452+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:14:13.505+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.291 seconds
+[2026-02-28T21:14:43.957+0000] {processor.py:161} INFO - Started process (PID=5179) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:14:43.959+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:14:43.964+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:14:43.963+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:14:44.737+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:14:44.818+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:14:44.817+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:14:44.873+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:14:44.872+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:14:44.983+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.034 seconds
+[2026-02-28T21:15:18.665+0000] {processor.py:161} INFO - Started process (PID=5233) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:15:18.668+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:15:18.674+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:15:18.673+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:15:13.234+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:15:13.285+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:15:13.284+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:15:13.318+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:15:13.317+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:15:13.368+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.084 seconds
+[2026-02-28T21:15:43.658+0000] {processor.py:161} INFO - Started process (PID=5286) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:15:43.661+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:15:43.667+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:15:43.667+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:15:38.466+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:15:38.517+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:15:38.516+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:15:38.553+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:15:38.553+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:15:38.608+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.304 seconds
+[2026-02-28T21:16:15.163+0000] {processor.py:161} INFO - Started process (PID=5346) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:16:15.170+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:16:15.176+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:16:15.175+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:16:10.016+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:16:10.085+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:16:10.084+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:16:10.138+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:16:10.138+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:16:10.210+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.417 seconds
+[2026-02-28T21:16:40.363+0000] {processor.py:161} INFO - Started process (PID=5405) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:16:40.367+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:16:40.376+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:16:40.374+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:16:41.210+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:16:41.263+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:16:41.262+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:16:41.297+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:16:41.296+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:16:41.365+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.014 seconds
+[2026-02-28T21:17:11.560+0000] {processor.py:161} INFO - Started process (PID=5464) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:17:11.564+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:17:11.568+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:17:11.568+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:17:12.472+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:17:12.519+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:17:12.518+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:17:12.557+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:17:12.556+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:17:12.607+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.062 seconds
+[2026-02-28T21:17:42.662+0000] {processor.py:161} INFO - Started process (PID=5522) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:17:42.671+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:17:42.681+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:17:42.680+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:17:43.510+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:17:43.561+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:17:43.560+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:17:43.599+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:17:43.596+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:17:43.670+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.033 seconds
+[2026-02-28T21:18:12.604+0000] {processor.py:161} INFO - Started process (PID=5578) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:18:12.611+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:18:12.656+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:18:12.649+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:18:13.898+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:18:13.947+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:18:13.946+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:18:13.982+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:18:13.982+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:18:14.044+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.484 seconds
+[2026-02-28T21:18:42.706+0000] {processor.py:161} INFO - Started process (PID=5639) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:18:42.709+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:18:42.716+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:18:42.715+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:18:43.458+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:18:43.507+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:18:43.506+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:18:43.539+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:18:43.538+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:18:43.591+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.895 seconds
+[2026-02-28T21:19:14.076+0000] {processor.py:161} INFO - Started process (PID=5699) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:19:14.078+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:19:14.082+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:19:14.082+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:19:14.992+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:19:15.036+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:19:15.035+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:19:15.067+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:19:15.066+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:19:15.122+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.055 seconds
+[2026-02-28T21:19:45.227+0000] {processor.py:161} INFO - Started process (PID=5758) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:19:45.230+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:19:45.236+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:19:45.235+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:19:45.971+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:19:46.015+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:19:46.014+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:19:46.042+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:19:46.042+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:19:46.091+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.874 seconds
+[2026-02-28T21:20:16.496+0000] {processor.py:161} INFO - Started process (PID=5818) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:20:16.499+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:20:16.504+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:20:16.503+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:20:17.369+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:20:17.410+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:20:17.409+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:20:17.444+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:20:17.443+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:20:17.502+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.014 seconds
+[2026-02-28T21:20:47.587+0000] {processor.py:161} INFO - Started process (PID=5876) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:20:47.590+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:20:47.597+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:20:47.596+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:20:48.106+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:20:48.164+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:20:48.163+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:20:48.202+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:20:48.201+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:20:48.274+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.195 seconds
+[2026-02-28T21:21:12.907+0000] {processor.py:161} INFO - Started process (PID=5924) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:21:12.910+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:21:12.915+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:21:12.914+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:21:13.811+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:21:14.221+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:21:14.220+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:21:14.266+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:21:14.265+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:21:14.366+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.469 seconds
+[2026-02-28T21:21:16.503+0000] {processor.py:161} INFO - Started process (PID=5939) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:21:16.505+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:21:16.509+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:21:16.509+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:21:17.526+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:21:17.574+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:21:17.573+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:21:17.648+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:21:17.648+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:21:17.729+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.234 seconds
+[2026-02-28T21:21:17.928+0000] {processor.py:161} INFO - Started process (PID=5941) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:21:17.933+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:21:17.942+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:21:17.941+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:21:18.711+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:21:18.788+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:21:18.786+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:21:18.826+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:21:18.825+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:21:19.154+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.751 seconds
+[2026-02-28T21:21:19.254+0000] {processor.py:161} INFO - Started process (PID=5943) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:21:19.257+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:21:19.264+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:21:19.263+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:21:20.755+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:21:20.883+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:21:20.882+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:21:20.934+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:21:20.933+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:21:21.032+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.787 seconds
+[2026-02-28T21:21:51.208+0000] {processor.py:161} INFO - Started process (PID=6001) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:21:51.212+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:21:51.221+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:21:51.220+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:21:52.047+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:21:52.091+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:21:52.091+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:21:52.118+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:21:52.117+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:21:52.165+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.966 seconds
+[2026-02-28T21:22:22.331+0000] {processor.py:161} INFO - Started process (PID=6067) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:22:22.337+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:22:22.343+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:22:22.342+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:22:23.160+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:22:23.211+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:22:23.210+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:22:23.238+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:22:23.238+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:22:23.279+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.959 seconds
+[2026-02-28T21:22:59.365+0000] {processor.py:161} INFO - Started process (PID=6127) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:22:59.367+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:22:59.372+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:22:59.371+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:22:54.021+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:22:54.057+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:22:54.056+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:22:54.085+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:22:54.084+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:22:54.136+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.171 seconds
+[2026-02-28T21:23:18.204+0000] {processor.py:161} INFO - Started process (PID=6178) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:23:18.207+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:23:18.215+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:23:18.214+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:23:19.087+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:23:19.134+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:23:19.133+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:23:19.175+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:23:19.175+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:23:19.285+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.107 seconds
+[2026-02-28T21:23:48.161+0000] {processor.py:161} INFO - Started process (PID=6235) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:23:48.168+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:23:48.183+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:23:48.180+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:23:49.321+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:23:49.443+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:23:49.431+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:23:49.522+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:23:49.522+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:23:49.582+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.445 seconds
+[2026-02-28T21:24:19.699+0000] {processor.py:161} INFO - Started process (PID=6295) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:24:19.702+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:24:19.707+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:24:19.706+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:24:20.407+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:24:20.485+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:24:20.484+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:24:20.539+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:24:20.539+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:24:20.629+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.107 seconds
+[2026-02-28T21:24:51.480+0000] {processor.py:161} INFO - Started process (PID=6352) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:24:51.490+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:24:51.498+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:24:51.497+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:24:52.415+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:24:52.472+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:24:52.470+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:24:52.512+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:24:52.511+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:24:52.619+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.164 seconds
+[2026-02-28T21:25:24.593+0000] {processor.py:161} INFO - Started process (PID=6409) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:25:24.595+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:25:24.601+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:25:24.600+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:25:18.880+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:25:18.929+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:25:18.928+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:25:18.977+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:25:18.976+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:25:19.044+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.852 seconds
+[2026-02-28T21:25:54.574+0000] {processor.py:161} INFO - Started process (PID=6467) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:25:54.577+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:25:54.593+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:25:54.592+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:25:49.918+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:25:49.963+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:25:49.963+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:25:49.996+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:25:49.996+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:25:50.045+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.832 seconds
+[2026-02-28T21:26:20.431+0000] {processor.py:161} INFO - Started process (PID=6526) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:26:20.433+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:26:20.437+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:26:20.436+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:26:21.305+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:26:24.375+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:26:24.375+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:26:24.402+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:26:24.401+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:26:24.478+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 4.551 seconds
+[2026-02-28T21:26:33.305+0000] {processor.py:161} INFO - Started process (PID=6560) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:26:33.308+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:26:33.314+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:26:33.313+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:26:34.440+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:26:34.484+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:26:34.482+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:26:34.550+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:26:34.549+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:26:34.672+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.877 seconds
+[2026-02-28T21:26:34.749+0000] {processor.py:161} INFO - Started process (PID=6562) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:26:34.751+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:26:34.754+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:26:34.753+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:26:35.673+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:26:35.746+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:26:35.737+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:26:35.788+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:26:35.788+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:26:35.851+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.107 seconds
+[2026-02-28T21:26:35.902+0000] {processor.py:161} INFO - Started process (PID=6564) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:26:35.904+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:26:35.907+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:26:35.906+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:26:36.549+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:26:36.579+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:26:36.578+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:26:36.596+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:26:36.596+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:26:42.686+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.741 seconds
+[2026-02-28T21:27:15.646+0000] {processor.py:161} INFO - Started process (PID=6625) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:27:15.648+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:27:15.651+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:27:15.650+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:27:17.333+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:27:17.379+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:27:17.378+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:27:17.403+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:27:17.403+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:27:17.432+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.792 seconds
+[2026-02-28T21:27:49.997+0000] {processor.py:161} INFO - Started process (PID=6682) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:27:50.001+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:27:50.012+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:27:50.011+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:27:44.935+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:27:44.972+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:27:44.971+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:27:45.016+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:27:45.015+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:27:45.062+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.402 seconds
+[2026-02-28T21:28:13.868+0000] {processor.py:161} INFO - Started process (PID=6739) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:28:13.871+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:28:13.874+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:28:13.874+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:28:14.705+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:28:14.736+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:28:14.735+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:28:14.771+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:28:14.770+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:28:14.803+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.943 seconds
+[2026-02-28T21:28:39.143+0000] {processor.py:161} INFO - Started process (PID=6793) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:28:39.148+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:28:39.162+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:28:39.161+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:28:40.464+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:28:40.858+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:28:40.857+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:28:40.894+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:28:40.893+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:28:40.962+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.827 seconds
+[2026-02-28T21:29:12.017+0000] {processor.py:161} INFO - Started process (PID=6854) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:29:12.018+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:29:12.022+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:29:12.021+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:29:12.891+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:29:12.960+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:29:12.959+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:29:12.989+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:29:12.988+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:29:13.092+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.080 seconds
+[2026-02-28T21:29:43.888+0000] {processor.py:161} INFO - Started process (PID=6921) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:29:43.896+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:29:43.901+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:29:43.900+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:29:44.817+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:29:44.848+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:29:44.847+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:29:44.909+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:29:44.908+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:29:44.987+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.623 seconds
+[2026-02-28T21:30:15.252+0000] {processor.py:161} INFO - Started process (PID=6979) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:30:15.254+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:30:15.260+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:30:15.258+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:30:16.024+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:30:16.053+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:30:16.052+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:30:16.078+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:30:16.077+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:30:16.121+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.876 seconds
+[2026-02-28T21:30:46.965+0000] {processor.py:161} INFO - Started process (PID=7036) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:30:46.966+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:30:46.969+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:30:46.969+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:30:47.996+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:30:48.045+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:30:48.045+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:30:48.087+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:30:48.086+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:30:48.139+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.179 seconds
+[2026-02-28T21:31:19.180+0000] {processor.py:161} INFO - Started process (PID=7093) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:31:19.182+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:31:19.192+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:31:19.191+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:31:21.306+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:31:21.414+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:31:21.412+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:31:21.473+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:31:21.472+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:31:21.545+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 2.876 seconds
+[2026-02-28T21:31:52.188+0000] {processor.py:161} INFO - Started process (PID=7153) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:31:52.190+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:31:52.194+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:31:52.194+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:31:54.375+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:31:54.399+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:31:54.399+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:31:54.417+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:31:54.417+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:31:54.456+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 2.776 seconds
+[2026-02-28T21:32:24.736+0000] {processor.py:161} INFO - Started process (PID=7223) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:32:24.750+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:32:24.756+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:32:24.756+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:32:25.603+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:32:25.648+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:32:25.647+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:32:25.677+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:32:25.677+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:32:25.780+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.052 seconds
+[2026-02-28T21:33:00.469+0000] {processor.py:161} INFO - Started process (PID=7283) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:00.470+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:33:00.473+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:00.473+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:32:54.813+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:32:54.845+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:32:54.844+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:32:54.864+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:32:54.864+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:32:54.896+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.756 seconds
+[2026-02-28T21:33:30.544+0000] {processor.py:161} INFO - Started process (PID=7340) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:30.547+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:33:30.553+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:30.552+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:25.086+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:25.116+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:25.115+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:33:25.141+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:25.141+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:33:25.177+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.964 seconds
+[2026-02-28T21:33:44.124+0000] {processor.py:161} INFO - Started process (PID=7376) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:44.126+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:33:44.130+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:44.130+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:50.592+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:44.442+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:44.442+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:33:44.461+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:44.461+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:33:44.505+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.886 seconds
+[2026-02-28T21:33:44.563+0000] {processor.py:161} INFO - Started process (PID=7378) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:44.565+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:33:44.569+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:44.568+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:45.118+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:45.134+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:45.134+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:33:45.150+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:45.149+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:33:45.182+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.624 seconds
+[2026-02-28T21:33:45.244+0000] {processor.py:161} INFO - Started process (PID=7380) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:45.246+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:33:45.251+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:45.250+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:45.931+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:45.947+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:45.946+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:33:45.963+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:45.962+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:33:45.996+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.760 seconds
+[2026-02-28T21:33:46.055+0000] {processor.py:161} INFO - Started process (PID=7382) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:46.056+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:33:46.059+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:46.058+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:46.770+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:46.789+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:46.788+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:33:46.812+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:46.811+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:33:46.852+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.803 seconds
+[2026-02-28T21:33:46.949+0000] {processor.py:161} INFO - Started process (PID=7384) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:46.952+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:33:46.956+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:46.955+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:47.783+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:47.810+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:47.810+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:33:47.829+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:47.828+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:33:47.862+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.919 seconds
+[2026-02-28T21:33:47.921+0000] {processor.py:161} INFO - Started process (PID=7392) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:47.922+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:33:47.925+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:47.925+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:48.757+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:48.776+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:48.776+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:33:48.793+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:48.792+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:33:48.850+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.935 seconds
+[2026-02-28T21:33:48.907+0000] {processor.py:161} INFO - Started process (PID=7394) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:48.908+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:33:48.911+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:48.911+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:49.666+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:33:49.681+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:49.681+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:33:49.697+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:33:49.697+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:33:55.550+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.826 seconds
+[2026-02-28T21:34:26.510+0000] {processor.py:161} INFO - Started process (PID=7453) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:34:26.513+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:34:26.516+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:34:26.516+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:34:21.094+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:34:21.123+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:34:21.122+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:34:21.146+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:34:21.146+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:34:21.182+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.000 seconds
+[2026-02-28T21:34:25.919+0000] {processor.py:161} INFO - Started process (PID=7485) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:34:25.921+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:34:25.924+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:34:25.923+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:34:27.425+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:34:27.700+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:34:27.698+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:34:27.760+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:34:27.759+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:34:27.885+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.970 seconds
+[2026-02-28T21:34:28.314+0000] {processor.py:161} INFO - Started process (PID=7493) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:34:28.317+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:34:28.323+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:34:28.322+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:34:29.426+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:34:29.442+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:34:29.441+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:34:29.464+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:34:29.464+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:34:29.501+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.208 seconds
+[2026-02-28T21:34:29.558+0000] {processor.py:161} INFO - Started process (PID=7496) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:34:29.560+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:34:29.562+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:34:29.562+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:34:30.203+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:34:30.256+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:34:30.255+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:34:30.325+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:34:30.324+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:34:30.381+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.325 seconds
+[2026-02-28T21:34:30.547+0000] {processor.py:161} INFO - Started process (PID=7498) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:34:30.552+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:34:30.570+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:34:30.569+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:34:32.461+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:34:32.508+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:34:32.505+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:34:32.614+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:34:32.613+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:34:32.732+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 2.203 seconds
+[2026-02-28T21:35:02.941+0000] {processor.py:161} INFO - Started process (PID=7555) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:35:02.986+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:35:02.994+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:35:02.993+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:35:05.542+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:35:05.686+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:35:05.678+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:35:05.776+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:35:05.775+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:35:05.872+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 3.440 seconds
+[2026-02-28T21:35:40.783+0000] {processor.py:161} INFO - Started process (PID=7611) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:35:40.786+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:35:40.790+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:35:40.790+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:35:36.418+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:35:36.473+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:35:36.472+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:35:36.507+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:35:36.506+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:35:36.563+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 2.108 seconds
+[2026-02-28T21:36:06.735+0000] {processor.py:161} INFO - Started process (PID=7680) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:36:06.737+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:36:06.740+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:36:06.740+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:36:07.493+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:36:07.525+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:36:07.524+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:36:07.549+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:36:07.549+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:36:07.622+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.893 seconds
+[2026-02-28T21:36:40.827+0000] {processor.py:161} INFO - Started process (PID=7734) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:36:40.828+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:36:40.831+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:36:40.831+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:36:35.086+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:36:35.112+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:36:35.112+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:36:35.128+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:36:35.128+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:36:35.158+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.656 seconds
+[2026-02-28T21:37:05.614+0000] {processor.py:161} INFO - Started process (PID=7794) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:37:05.616+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:37:05.622+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:37:05.620+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:37:06.484+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:37:06.517+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:37:06.516+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:37:06.575+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:37:06.574+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:37:06.651+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.043 seconds
+[2026-02-28T21:37:36.953+0000] {processor.py:161} INFO - Started process (PID=7854) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:37:36.954+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:37:36.958+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:37:36.957+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:37:37.651+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:37:37.697+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:37:37.696+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:37:37.733+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:37:37.733+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:37:37.776+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.829 seconds
+[2026-02-28T21:38:08.579+0000] {processor.py:161} INFO - Started process (PID=7911) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:38:08.580+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:38:08.583+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:38:08.582+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:38:09.223+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:38:09.245+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:38:09.244+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:38:09.259+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:38:09.259+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:38:09.290+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.716 seconds
+[2026-02-28T21:38:34.849+0000] {processor.py:161} INFO - Started process (PID=7962) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:38:34.851+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:38:34.855+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:38:34.854+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:38:35.784+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:38:35.851+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:38:35.850+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:38:35.906+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:38:35.905+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:38:35.956+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.117 seconds
+[2026-02-28T21:39:04.874+0000] {processor.py:161} INFO - Started process (PID=8020) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:39:04.875+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:39:04.881+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:39:04.880+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:39:06.521+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:39:06.555+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:39:06.554+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:39:06.574+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:39:06.573+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:39:06.612+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.743 seconds
+[2026-02-28T21:39:37.248+0000] {processor.py:161} INFO - Started process (PID=8078) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:39:37.249+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:39:37.252+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:39:37.252+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:39:37.809+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:39:37.835+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:39:37.834+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:39:37.851+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:39:37.851+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:39:37.884+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.643 seconds
+[2026-02-28T21:40:04.958+0000] {processor.py:161} INFO - Started process (PID=8132) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:40:04.961+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:40:04.969+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:40:04.968+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:40:05.945+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:40:05.970+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:40:05.969+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:40:05.987+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:40:05.987+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:40:06.027+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.077 seconds
+[2026-02-28T21:40:36.251+0000] {processor.py:161} INFO - Started process (PID=8189) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:40:36.253+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:40:36.255+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:40:36.255+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:40:36.840+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:40:36.865+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:40:36.864+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:40:36.880+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:40:36.880+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:40:36.913+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.667 seconds
+[2026-02-28T21:41:07.133+0000] {processor.py:161} INFO - Started process (PID=8256) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:41:07.136+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:41:07.139+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:41:07.138+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:41:08.490+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:41:08.605+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:41:08.604+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:41:08.682+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:41:08.682+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:41:08.776+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.648 seconds
+[2026-02-28T21:41:39.151+0000] {processor.py:161} INFO - Started process (PID=8313) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:41:39.152+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:41:39.156+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:41:39.156+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:41:39.673+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:41:39.696+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:41:39.695+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:41:39.709+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:41:39.709+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:41:39.739+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.596 seconds
+[2026-02-28T21:42:10.512+0000] {processor.py:161} INFO - Started process (PID=8371) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:42:10.514+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:42:10.517+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:42:10.516+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:42:10.655+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:42:10.684+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:42:10.683+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:42:10.704+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:42:10.703+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:42:10.742+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.746 seconds
+[2026-02-28T21:42:46.429+0000] {processor.py:161} INFO - Started process (PID=8428) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:42:46.430+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:42:46.434+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:42:46.433+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:42:40.834+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:42:40.874+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:42:40.873+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:42:40.906+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:42:40.906+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:42:40.944+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.832 seconds
+[2026-02-28T21:43:10.290+0000] {processor.py:161} INFO - Started process (PID=8485) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:43:10.292+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:43:10.295+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:43:10.294+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:43:10.947+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:43:10.983+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:43:10.982+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:43:11.014+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:43:11.013+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:43:11.042+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.758 seconds
+[2026-02-28T21:43:41.503+0000] {processor.py:161} INFO - Started process (PID=8534) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:43:41.504+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:43:41.507+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:43:41.507+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:43:35.985+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:43:36.008+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:43:36.008+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:43:36.023+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:43:36.023+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:43:36.051+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.863 seconds
+[2026-02-28T21:44:06.220+0000] {processor.py:161} INFO - Started process (PID=8595) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:44:06.221+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:44:06.225+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:44:06.224+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:44:06.861+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:44:06.883+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:44:06.883+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:44:06.896+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:44:06.896+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:44:06.922+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.706 seconds
+[2026-02-28T21:44:37.221+0000] {processor.py:161} INFO - Started process (PID=8654) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:44:37.223+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:44:37.227+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:44:37.227+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:44:38.010+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:44:38.039+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:44:38.039+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:44:38.058+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:44:38.058+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:44:38.089+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.874 seconds
+[2026-02-28T21:45:08.818+0000] {processor.py:161} INFO - Started process (PID=8713) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:45:08.820+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:45:08.825+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:45:08.824+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:45:09.476+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:45:09.499+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:45:09.498+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:45:09.513+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:45:09.512+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:45:09.542+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.729 seconds
+[2026-02-28T21:45:41.729+0000] {processor.py:161} INFO - Started process (PID=8762) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:45:41.730+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:45:41.734+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:45:41.733+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:45:36.372+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:45:36.398+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:45:36.398+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:45:36.416+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:45:36.415+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:45:36.447+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.034 seconds
+[2026-02-28T21:46:05.615+0000] {processor.py:161} INFO - Started process (PID=8822) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:46:05.617+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:46:05.625+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:46:05.621+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:46:06.331+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:46:06.352+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:46:06.351+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:46:06.365+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:46:06.365+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:46:06.420+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.810 seconds
+[2026-02-28T21:46:36.815+0000] {processor.py:161} INFO - Started process (PID=8865) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:46:36.817+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:46:36.821+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:46:36.820+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:46:31.080+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:46:31.103+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:46:31.103+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:46:31.118+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:46:31.117+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:46:31.148+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.646 seconds
+[2026-02-28T21:47:01.854+0000] {processor.py:161} INFO - Started process (PID=8930) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:47:01.855+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:47:01.858+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:47:01.857+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:47:02.450+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:47:02.476+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:47:02.475+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:47:02.490+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:47:02.490+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:47:02.519+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.670 seconds
+[2026-02-28T21:47:32.612+0000] {processor.py:161} INFO - Started process (PID=8990) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:47:32.613+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:47:32.617+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:47:32.616+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:47:33.311+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:47:33.337+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:47:33.337+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:47:33.359+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:47:33.359+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:47:33.394+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.788 seconds
+[2026-02-28T21:48:04.207+0000] {processor.py:161} INFO - Started process (PID=9047) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:48:04.209+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:48:04.212+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:48:04.211+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:48:04.736+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:48:04.760+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:48:04.759+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:48:04.807+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:48:04.806+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:48:04.838+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.636 seconds
+[2026-02-28T21:48:34.922+0000] {processor.py:161} INFO - Started process (PID=9107) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:48:34.923+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:48:34.925+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:48:34.925+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:48:35.516+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:48:35.542+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:48:35.541+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:48:35.561+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:48:35.560+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:48:35.590+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.673 seconds
+[2026-02-28T21:49:07.090+0000] {processor.py:161} INFO - Started process (PID=9148) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:49:07.091+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:49:07.094+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:49:07.094+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:49:01.847+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:49:01.893+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:49:01.892+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:49:01.919+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:49:01.919+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:49:01.960+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.181 seconds
+[2026-02-28T21:49:32.588+0000] {processor.py:161} INFO - Started process (PID=9208) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:49:32.590+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:49:32.592+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:49:32.592+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:49:33.409+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:49:33.484+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:49:33.483+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:49:33.543+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:49:33.542+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:49:33.592+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 1.009 seconds
+[2026-02-28T21:50:03.791+0000] {processor.py:161} INFO - Started process (PID=9266) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:50:03.792+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:50:03.795+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:50:03.794+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:50:04.421+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:50:04.444+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:50:04.444+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:50:04.460+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:50:04.460+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:50:04.494+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.707 seconds
+[2026-02-28T21:50:31.088+0000] {processor.py:161} INFO - Started process (PID=9320) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:50:31.089+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:50:31.092+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:50:31.092+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:50:31.707+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:50:31.731+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:50:31.730+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:50:31.748+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:50:31.748+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:50:31.775+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.693 seconds
+[2026-02-28T21:51:02.394+0000] {processor.py:161} INFO - Started process (PID=9376) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:51:02.397+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:51:02.401+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:51:02.401+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:50:56.819+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:50:56.849+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:50:56.849+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:50:56.866+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:50:56.866+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:50:56.895+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.814 seconds
+[2026-02-28T21:51:27.756+0000] {processor.py:161} INFO - Started process (PID=9436) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:51:27.757+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:51:27.760+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:51:27.759+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:51:28.303+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:51:28.333+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:51:28.332+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:51:28.349+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:51:28.349+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:51:28.380+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.629 seconds
+[2026-02-28T21:51:58.615+0000] {processor.py:161} INFO - Started process (PID=9494) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:51:58.617+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:51:58.621+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:51:58.620+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:51:59.193+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:51:59.220+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:51:59.219+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:51:59.241+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:51:59.240+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:51:59.273+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.664 seconds
+[2026-02-28T21:52:32.520+0000] {processor.py:161} INFO - Started process (PID=9548) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:52:32.522+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:52:32.527+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:52:32.526+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:52:26.897+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:52:26.918+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:52:26.918+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:52:26.932+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:52:26.932+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:52:26.962+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.752 seconds
+[2026-02-28T21:52:57.887+0000] {processor.py:161} INFO - Started process (PID=9613) to work on /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:52:57.889+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/first_etl_dag.py for tasks to queue
+[2026-02-28T21:52:57.894+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:52:57.893+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:52:58.766+0000] {processor.py:840} INFO - DAG(s) 'first_simple_etl_dag' retrieved from /opt/airflow/dags/first_etl_dag.py
+[2026-02-28T21:52:58.786+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:52:58.786+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-28T21:52:58.810+0000] {logging_mixin.py:188} INFO - [2026-02-28T21:52:58.810+0000] {dag.py:3823} INFO - Setting next_dagrun for first_simple_etl_dag to None, run_after=None
+[2026-02-28T21:52:58.865+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/first_etl_dag.py took 0.989 seconds

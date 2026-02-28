@@ -1,0 +1,22 @@
+[2026-02-28T21:21:47.475+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: first_simple_etl_dag.transform_data manual__2026-02-28T21:21:32.167444+00:00 [queued]>
+[2026-02-28T21:21:47.496+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: first_simple_etl_dag.transform_data manual__2026-02-28T21:21:32.167444+00:00 [queued]>
+[2026-02-28T21:21:47.497+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-02-28T21:21:47.535+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): transform_data> on 2026-02-28 21:21:32.167444+00:00
+[2026-02-28T21:21:47.548+0000] {standard_task_runner.py:60} INFO - Started process 834 to run task
+[2026-02-28T21:21:47.557+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'first_simple_etl_dag', 'transform_data', 'manual__2026-02-28T21:21:32.167444+00:00', '--job-id', '8', '--raw', '--subdir', 'DAGS_FOLDER/first_etl_dag.py', '--cfg-path', '/tmp/tmpxm3o1e6c']
+[2026-02-28T21:21:47.561+0000] {standard_task_runner.py:88} INFO - Job 8: Subtask transform_data
+[2026-02-28T21:21:47.672+0000] {task_command.py:423} INFO - Running <TaskInstance: first_simple_etl_dag.transform_data manual__2026-02-28T21:21:32.167444+00:00 [running]> on host f835d0a2192c
+[2026-02-28T21:21:47.862+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='first_simple_etl_dag' AIRFLOW_CTX_TASK_ID='transform_data' AIRFLOW_CTX_EXECUTION_DATE='2026-02-28T21:21:32.167444+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-28T21:21:32.167444+00:00'
+[2026-02-28T21:21:47.865+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 199, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 216, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+TypeError: transform_data() missing 1 required positional argument: 'data'
+[2026-02-28T21:21:47.882+0000] {taskinstance.py:1138} INFO - Marking task as FAILED. dag_id=first_simple_etl_dag, task_id=transform_data, execution_date=20260228T212132, start_date=20260228T212147, end_date=20260228T212147
+[2026-02-28T21:21:47.914+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 8 for task transform_data (transform_data() missing 1 required positional argument: 'data'; 834)
+[2026-02-28T21:21:47.951+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2026-02-28T21:21:48.024+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

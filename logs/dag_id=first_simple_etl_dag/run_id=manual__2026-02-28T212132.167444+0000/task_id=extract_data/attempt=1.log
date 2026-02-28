@@ -1,0 +1,75 @@
+[2026-02-28T21:21:42.564+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: first_simple_etl_dag.extract_data manual__2026-02-28T21:21:32.167444+00:00 [queued]>
+[2026-02-28T21:21:42.587+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: first_simple_etl_dag.extract_data manual__2026-02-28T21:21:32.167444+00:00 [queued]>
+[2026-02-28T21:21:42.588+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-02-28T21:21:42.623+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): extract_data> on 2026-02-28 21:21:32.167444+00:00
+[2026-02-28T21:21:42.636+0000] {standard_task_runner.py:60} INFO - Started process 831 to run task
+[2026-02-28T21:21:42.643+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'first_simple_etl_dag', 'extract_data', 'manual__2026-02-28T21:21:32.167444+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/first_etl_dag.py', '--cfg-path', '/tmp/tmplgqt0vky']
+[2026-02-28T21:21:42.646+0000] {standard_task_runner.py:88} INFO - Job 7: Subtask extract_data
+[2026-02-28T21:21:42.764+0000] {task_command.py:423} INFO - Running <TaskInstance: first_simple_etl_dag.extract_data manual__2026-02-28T21:21:32.167444+00:00 [running]> on host f835d0a2192c
+[2026-02-28T21:21:42.991+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='first_simple_etl_dag' AIRFLOW_CTX_TASK_ID='extract_data' AIRFLOW_CTX_EXECUTION_DATE='2026-02-28T21:21:32.167444+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-28T21:21:32.167444+00:00'
+[2026-02-28T21:21:43.094+0000] {logging_mixin.py:188} INFO - Data extracted successfully from /opt/***/dags/../data/crypto50_metadata.csv
+[2026-02-28T21:21:43.096+0000] {logging_mixin.py:188} INFO - Extracted data shape: (50, 8)
+[2026-02-28T21:21:43.184+0000] {logging_mixin.py:188} INFO -   Symbol      Name    Ticker  ... DataRows   FirstDate    LastDate
+0    BTC   Bitcoin   BTC-USD  ...     4171  2014-09-17  2026-02-16
+1    ETH  Ethereum   ETH-USD  ...     3022  2017-11-09  2026-02-16
+2   USDT    Tether  USDT-USD  ...     3022  2017-11-09  2026-02-16
+3    XRP       XRP   XRP-USD  ...     3022  2017-11-09  2026-02-16
+4    BNB       BNB   BNB-USD  ...     3022  2017-11-09  2026-02-16
+
+[5 rows x 8 columns]
+[2026-02-28T21:21:43.185+0000] {python.py:201} INFO - Done. Returned value was:        Symbol               Name  ...   FirstDate    LastDate
+0         BTC            Bitcoin  ...  2014-09-17  2026-02-16
+1         ETH           Ethereum  ...  2017-11-09  2026-02-16
+2        USDT             Tether  ...  2017-11-09  2026-02-16
+3         XRP                XRP  ...  2017-11-09  2026-02-16
+4         BNB                BNB  ...  2017-11-09  2026-02-16
+5         SOL             Solana  ...  2020-04-10  2026-02-16
+6        USDC           USD Coin  ...  2018-10-08  2026-02-16
+7        DOGE           Dogecoin  ...  2017-11-09  2026-02-16
+8         ADA            Cardano  ...  2017-11-09  2026-02-16
+9         TRX               TRON  ...  2017-11-09  2026-02-16
+10       AVAX          Avalanche  ...  2020-07-13  2026-02-16
+11       LINK          Chainlink  ...  2017-11-09  2026-02-16
+12   TON11419            Toncoin  ...  2021-08-27  2026-02-16
+13       SHIB          Shiba Inu  ...  2020-08-01  2026-02-16
+14   SUI20947                Sui  ...  2023-05-03  2026-02-16
+15        XLM            Stellar  ...  2017-11-09  2026-02-16
+16        DOT           Polkadot  ...  2020-08-20  2026-02-16
+17       HBAR             Hedera  ...  2019-09-17  2026-02-16
+18        BCH       Bitcoin Cash  ...  2017-11-09  2026-02-16
+19        LTC           Litecoin  ...  2014-09-17  2026-02-16
+20    UNI7083            Uniswap  ...  2020-09-18  2026-02-16
+21       HYPE        Hyperliquid  ...  2021-01-12  2024-08-27
+22       NEAR      NEAR Protocol  ...  2020-10-14  2026-02-16
+23  PEPE24478               Pepe  ...  2023-04-17  2026-02-16
+24        DAI                Dai  ...  2019-11-22  2026-02-16
+25       AAVE               Aave  ...  2020-10-02  2026-02-16
+26        ICP  Internet Computer  ...  2021-05-10  2026-02-16
+27   APT21794              Aptos  ...  2022-10-19  2026-02-16
+28        ETC   Ethereum Classic  ...  2017-11-09  2026-02-16
+29       RNDR             Render  ...  2020-06-11  2024-07-21
+30        KAS              Kaspa  ...  2022-06-01  2026-02-16
+31      MATIC            Polygon  ...  2019-04-28  2025-03-24
+32        CRO             Cronos  ...  2018-12-14  2026-02-16
+33        VET            VeChain  ...  2018-08-03  2026-02-16
+34       ATOM             Cosmos  ...  2019-03-14  2026-02-16
+35        FIL           Filecoin  ...  2017-12-13  2026-02-16
+36        XMR             Monero  ...  2017-11-09  2026-02-16
+37       ALGO           Algorand  ...  2019-06-21  2026-02-16
+38   ARB11841           Arbitrum  ...  2023-03-23  2026-02-16
+39        FTM             Fantom  ...  2018-10-30  2025-01-13
+40       BONK               Bonk  ...  2022-12-30  2026-02-16
+41      THETA              Theta  ...  2018-01-17  2026-02-16
+42        MKR              Maker  ...  2017-11-20  2026-02-16
+43    GRT6719          The Graph  ...  2020-12-18  2026-02-16
+44        INJ          Injective  ...  2020-10-21  2026-02-16
+45    STX4847             Stacks  ...  2019-10-29  2026-02-16
+46        MNT             Mantle  ...  2022-09-29  2024-01-09
+47   IMX10603          Immutable  ...  2021-11-06  2026-02-16
+48      FLOKI              Floki  ...  2021-07-10  2026-02-16
+49        FET           Fetch.ai  ...  2019-03-02  2026-02-16
+
+[50 rows x 8 columns]
+[2026-02-28T21:21:43.401+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=first_simple_etl_dag, task_id=extract_data, execution_date=20260228T212132, start_date=20260228T212142, end_date=20260228T212143
+[2026-02-28T21:21:43.468+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-02-28T21:21:43.528+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check
